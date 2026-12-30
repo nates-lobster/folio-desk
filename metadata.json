@@ -1,0 +1,6 @@
+{
+  "name": "FolioDesk",
+  "description": "Self-hosted PDF homework assignment platform with teacher annotation tools, distraction-free student workspace, and scrubbable activity review timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
